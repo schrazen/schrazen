@@ -2,7 +2,7 @@
 
 BSIT student based in Pasig, Philippines. I mostly build backend services, Electron desktop apps, and automation tools.
 
-Live portfolio & interactive demos: [Portfolio](https://your-portfolio.vercel.app)
+portfolio: [Portfolio](https://schrazen-portfolio.vercel.app/)
 
 ---
 
