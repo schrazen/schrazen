@@ -27,5 +27,4 @@ BSIT student based in Pasig, Philippines. I mostly build backend services, Elect
 
 ### Contact
 
-- Portfolio: [your-portfolio.vercel.app](https://your-portfolio.vercel.app)
 - Email: [lancepatrick016@gmail.com](mailto:lancepatrick016@gmail.com)
